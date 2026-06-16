@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pausas Activas - Grafitplast S.A.S.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/presentation.css" />
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="top-bar">
+        <div class="brand">
+          <span class="brand-mark">GP</span>
+          <span>Grafitplast S.A.S. - Pausas Activas</span>
+        </div>
+        <div class="top-actions">
+          <span id="progress-text">Slide 1 de 12</span>
+          <button
+            type="button"
+            id="btn-fullscreen"
+            title="Pantalla completa (F)"
+          >
+            Pantalla completa
+          </button>
+        </div>
+      </header>
+
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-fill"></div>
+      </div>
+
+      <main id="stage" class="slide" aria-live="polite"></main>
+
+      <footer class="bottom-bar">
+        <button type="button" id="btn-prev" class="nav-btn">
+          &larr; Anterior
+        </button>
+        <p id="keyboard-hint">
+          &larr; &rarr; navegar &middot; F pantalla completa &middot; M men&uacute;
+        </p>
+        <button type="button" id="btn-next" class="nav-btn primary">
+          Siguiente &rarr;
+        </button>
+      </footer>
+    </div>
+
+    <aside id="slide-menu" class="slide-menu" aria-hidden="true">
+      <div class="menu-header">
+        <h2>Ir a slide</h2>
+        <button type="button" id="menu-close" aria-label="Cerrar men&uacute;">
+          &times;
+        </button>
+      </div>
+      <nav id="menu-list" class="menu-list"></nav>
+    </aside>
+
+    <div id="widgets-pool" hidden aria-hidden="true">
+      <div id="exercise-timer" class="timer-widget" hidden>
+        <div class="timer-top">
+          <span class="timer-label">Timer</span>
+          <span class="timer-display">00:00</span>
+        </div>
+        <div class="timer-track">
+          <div class="timer-progress-bar"></div>
+        </div>
+        <div class="timer-actions">
+          <button type="button" class="timer-start">Iniciar</button>
+          <button type="button" class="timer-pause">Pausar</button>
+          <button type="button" class="timer-reset">Reiniciar</button>
+        </div>
+      </div>
+
+      <div id="breathing-guide" class="breathing-widget" hidden>
+        <p class="breath-title">Gu&iacute;a de respiraci&oacute;n 4-4-4</p>
+        <div class="breath-circle-wrap">
+          <div class="breath-circle"></div>
+          <span class="breath-phase">Inhala</span>
+        </div>
+        <p class="breath-cycle">
+          Ciclos: <span class="breath-cycle-count">0 / 5</span>
+        </p>
+        <div class="timer-actions">
+          <button type="button" class="breath-start">Iniciar</button>
+          <button type="button" class="breath-stop">Detener</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/slides.js"></script>
+    <script src="js/media.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/presentation.js"></script>
+  </body>
+</html>
